@@ -1,0 +1,6 @@
+{
+  "name": "Social Downloads",
+  "description": "Multi-Platform media downloader with dedicated SEO landing pages for YouTube (Videos, Shorts, Thumbnails), Instagram (Reels, Videos, Photos, DP, Stories, Highlights), and TeraBox (Videos, Files).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

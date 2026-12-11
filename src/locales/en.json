@@ -1,0 +1,139 @@
+{
+  "brandName": "InstaGrabber",
+  "tagline": "Fast, Safe & Public Instagram Media Downloader",
+  "nav": {
+    "home": "Home",
+    "video": "Video",
+    "reels": "Reels",
+    "photo": "Photo",
+    "dp": "Profile DP",
+    "stories": "Stories",
+    "highlights": "Highlights",
+    "youtube": "YouTube (HD/MP3)",
+    "terabox": "TeraBox Bypass",
+    "batch": "Batch Mode",
+    "howTo": "How to Download",
+    "faq": "FAQ",
+    "contact": "Contact",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "dmca": "DMCA / Copyright",
+    "admin": "Admin Panel",
+    "history": "History"
+  },
+  "hero": {
+    "title": "Download Instagram Videos, Reels & Photos",
+    "subtitle": "Fast, high-speed downloader for publicly accessible Instagram content. 100% Free, HD Quality & No Login Required.",
+    "notice": "Only publicly accessible content is supported. No passwords or private profiles.",
+    "placeholder": "Paste public Instagram link (e.g. instagram.com/reel/...) or username...",
+    "btnSearch": "Download",
+    "btnPaste": "Paste",
+    "btnClear": "Clear",
+    "checking": "Checking URL...",
+    "finding": "Finding available content...",
+    "preparing": "Preparing download..."
+  },
+  "modes": {
+    "all": "All-in-One",
+    "reels": "Reels Downloader",
+    "video": "Video Downloader",
+    "photo": "Photo & Carousel",
+    "dp": "Profile DP Viewer",
+    "stories": "Public Stories",
+    "highlights": "Public Highlights",
+    "youtube": "YouTube (1080p / MP3)",
+    "terabox": "TeraBox Direct Bypass",
+    "batch": "Multi-URL Batch"
+  },
+  "result": {
+    "download": "Download",
+    "downloadAll": "Download All Available Media",
+    "downloadMp4": "Download MP4",
+    "downloadMp3": "Download Audio (MP3)",
+    "downloadJpg": "Download Photo",
+    "viewHd": "View Full HD",
+    "shareToGallery": "Save to Gallery",
+    "copyLink": "Copy Direct Link",
+    "copied": "Link Copied!",
+    "offlineSaved": "File saved offline to your device Downloads / Gallery.",
+    "playView": "Play / View",
+    "item": "Media Item",
+    "publicNotice": "This content was retrieved from a publicly accessible post."
+  },
+  "dp": {
+    "title": "Instagram DP (Profile Picture) Viewer & Downloader",
+    "subtitle": "Enter any public Instagram profile link or @username to view and download full-resolution profile photo.",
+    "inputPlaceholder": "Enter username or instagram.com/username",
+    "viewFull": "View Full Size",
+    "downloadDp": "Download HD Profile Photo"
+  },
+  "stories": {
+    "title": "Instagram Stories Downloader",
+    "subtitle": "Download active public stories directly. Stories are temporary and expire after 24 hours.",
+    "unavailable": "Public story data is currently unavailable for this user."
+  },
+  "highlights": {
+    "title": "Instagram Highlights Downloader",
+    "subtitle": "View and download public story highlights from public profiles.",
+    "unavailable": "This public Highlight cannot currently be retrieved."
+  },
+  "howTo": {
+    "title": "How to Download from Instagram",
+    "subtitle": "Download in 3 simple steps on Android, iPhone, PC, or Mac",
+    "step1Title": "1. Copy Public Link",
+    "step1Desc": "Open Instagram, tap the Share icon on any Reel, Post or Video, and tap 'Copy link'.",
+    "step2Title": "2. Paste Link in InstaGrabber",
+    "step2Desc": "Paste the copied URL into the box above and tap the 'Download' button.",
+    "step3Title": "3. Save Offline to Device",
+    "step3Desc": "Select 1080p MP4 or JPG. The file downloads directly to your device storage & Gallery."
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "items": [
+      {
+        "q": "Is InstaGrabber free to use?",
+        "a": "Yes, InstaGrabber is 100% free with unlimited downloads. No subscriptions or hidden fees."
+      },
+      {
+        "q": "Can I download from private Instagram accounts?",
+        "a": "No. InstaGrabber works strictly with publicly accessible content to respect creator privacy and platform terms. Private accounts and authenticated stories cannot be accessed."
+      },
+      {
+        "q": "Where are downloaded files saved on mobile phones and computers?",
+        "a": "On Android and iPhone, files are saved directly into your device 'Downloads' folder and can be opened in your Gallery or Files app. On computers, they appear in your standard browser Downloads folder."
+      },
+      {
+        "q": "Do I need to enter my Instagram password or log in?",
+        "a": "Never! InstaGrabber never asks for passwords, logins, or private account credentials. You only need the public share link."
+      },
+      {
+        "q": "Can I download multi-image Instagram carousels?",
+        "a": "Yes! When you paste a carousel post, all slides are extracted so you can download individual photos/videos or download all of them."
+      },
+      {
+        "q": "Are Instagram Reels downloaded in original 1080p quality?",
+        "a": "Yes, our high-speed engine delivers the highest available original resolution up to 1080p 60fps MP4 with original audio tracks."
+      }
+    ]
+  },
+  "admin": {
+    "title": "Admin Dashboard & Control Center",
+    "stats": "Analytics & Stats",
+    "settings": "Settings & Gates",
+    "logs": "Telemetry Logs"
+  },
+  "legal": {
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "contact": "Contact Support",
+    "disclaimer": "Disclaimer: InstaGrabber is an independent tool for publicly accessible media and is not affiliated with, sponsored by, or endorsed by Instagram or Meta Platforms Inc."
+  },
+  "errors": {
+    "invalidUrl": "Please enter a valid Instagram URL or username.",
+    "unsupportedUrl": "Unsupported URL. Please enter a valid Instagram post, reel, story, or profile link.",
+    "privateContent": "Sorry, this content is from a private account or requires authentication and cannot be accessed.",
+    "unavailable": "Sorry, this content is unavailable or cannot be accessed at this time.",
+    "rateLimited": "Too many requests. Please wait a few moments and try again.",
+    "serverError": "Something went wrong while processing. Please try again."
+  }
+}
